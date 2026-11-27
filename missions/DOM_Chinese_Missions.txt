@@ -2488,6 +2488,13 @@ ming_missions_2_b = {
 					}
 					amount = 4 
 				}
+				AND = {
+					stability = 3
+					empire_of_china_reform_passed = seaban_decision
+					empire_of_china_reform_passed = establish_silver_standard_decision
+					empire_of_china_reform_passed = tributary_embassies_decision
+					empire_of_china_reform_passed = vassalize_tributaries_decision
+				}
 			}
 			government_reform_progress = 150
 		}
@@ -4259,6 +4266,7 @@ ming_missions_3_b = {
 				province_id = 2144
 				province_id = 4213
 				province_id = 692
+				province_id = 1838
 			}
 			OR = {
 				NOT = { num_of_times_improved = 10 }
@@ -4282,6 +4290,16 @@ ming_missions_3_b = {
 				owned_by = ROOT
 				has_manufactory_trigger = yes
 			}
+			1838 = {
+				num_of_times_improved = 10
+				owned_by = ROOT
+				has_manufactory_trigger = yes
+			}
+			2157 = {
+				num_of_times_improved = 10
+				owned_by = ROOT
+				has_manufactory_trigger = yes
+			}
 		}
 		
 		effect = {
@@ -4293,6 +4311,12 @@ ming_missions_3_b = {
 			}
 			692 = {
 				change_trade_goods = silk
+			}
+			1838 = {
+				change_trade_goods = dyes
+			}
+			2157 = {
+				change_trade_goods = dyes
 			}
 		}
 	}
@@ -4430,10 +4454,16 @@ ming_missions_3_b = {
 					value = 1
 				}
 			}
-			NOT = {
-				num_of_estate_privileges = {
-					estate = estate_nobles
-					value = 1 
+			if = {
+				limit = { has_estate = estate_nobles }
+				OR = {
+					NOT = {
+						num_of_estate_privileges = {
+							estate = estate_nobles
+							value = 1 
+						}
+					}
+					has_reform = qng_enlightened_assembly_reform
 				}
 			}
 			OR = { # parliament of heaven check
@@ -4517,7 +4547,7 @@ ming_missions_3_b = {
 					extend_golden_age = 240
 				}
 			}
-			set_country_flag = mng_shengshi_reward_flag 
+			set_country_flag = mng_shengshi_reward_flag
 			add_country_modifier = {
 				name = mng_well_governed_era_modifier 
 				duration = 9125 
@@ -7520,7 +7550,7 @@ DOM_Qing_Missions_5_intial = {
 	}
 }
 
-DOM_Qing_Missions_5_a = { 
+DOM_Qing_Missions_5_a = {
 	slot = 5
 	generic = no
 	ai = yes
@@ -7535,7 +7565,7 @@ DOM_Qing_Missions_5_a = {
 	has_country_shield = yes	
 	
 	qng_allow_foreign_exchanges = {
-		icon = mission_rb_scottish_the_darien_scheme 
+		icon = mission_rb_scottish_the_darien_scheme
 		required_missions = { qng_regulate_trade }
 		position = 11
 		
@@ -7559,7 +7589,7 @@ DOM_Qing_Missions_5_a = {
 	}
 	
 	qng_chinese_industrial_revolution = {
-		icon = mission_state_manufactories 
+		icon = mission_state_manufactories
 		required_missions = { qng_allow_foreign_exchanges qng_high_qing_era }
 		position = 13
 		trigger = {
@@ -7602,7 +7632,7 @@ DOM_Qing_Missions_5_a = {
 			}
 		}
 	}
-}	
+}
 
 DOM_Qing_Missions_5_b = { 
 	slot = 5

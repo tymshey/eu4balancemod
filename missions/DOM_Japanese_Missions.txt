@@ -822,6 +822,27 @@ japanese_missions_eoc_1 = {
 			set_country_flag = mng_enable_3_grand_coordinators_offices_flag 
 		}
 	}
+
+	qng_enlightened_assembly2 = {
+		icon = mission_alliances
+		required_missions = { mng_promote_grand_coordinators2 }
+		position = 1
+		trigger = {
+			empire_of_china_num_reforms_passed = 10
+			has_final_tier_reforms_trigger = yes
+			if = { 
+				limit = { is_emperor_of_china = yes }
+				imperial_mandate = 90
+			}
+			else = { legitimacy = 90 }
+			absolutism = 80
+		}
+		
+		effect = { 
+			add_government_reform = qng_enlightened_assembly_reform
+			add_adm_power = 100 
+		}
+	}
 }
 	
 DOM_japanse_missions_2_a = {
@@ -1655,6 +1676,13 @@ japanese_missions_eoc_2 = {
 					}
 					amount = 4 
 				}
+				AND = {
+					stability = 3
+					empire_of_china_reform_passed = seaban_decision
+					empire_of_china_reform_passed = establish_silver_standard_decision
+					empire_of_china_reform_passed = tributary_embassies_decision
+					empire_of_china_reform_passed = vassalize_tributaries_decision
+				}
 			}
 			government_reform_progress = 150 
 		}
@@ -2445,6 +2473,13 @@ DOM_japanse_missions_3_china_vanilla = {
 			}
 		}
 		effect = {
+			manchuria_region = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT }
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
 			add_country_modifier = {
 				name = jap_commercialization_of_mineral_resources_modifier
 				duration = 7300 
@@ -2473,6 +2508,73 @@ DOM_japanse_missions_3_china_vanilla = {
 			}
 			else = { 
 				north_china_region = { limit = { country_or_non_sovereign_subject_holds = ROOT } add_local_autonomy = -10 } 
+			}
+		}
+	}
+
+	jap_conquer_manchuria = {
+		icon = mission_manchu_warrior
+		required_missions = { jap_conquer_north_china }
+		position = 1
+		provinces_to_highlight = {
+			region = manchuria_region 
+			NOT = { country_or_non_sovereign_subject_holds = ROOT }
+		}
+		trigger = {
+			num_of_provinces_owned_or_owned_by_non_sovereign_subjects_with = {
+				region = manchuria_region 
+				value = 25 
+			}
+		}
+		effect = {
+			mongolia_region = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT }
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			shanshan_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT }
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			tarim_basin_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT }
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			kashgaria_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT }
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			kyrgyzstan_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT }
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			arys_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT }
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
+			}
+			ferghana_area = {
+				limit = {
+					NOT = { is_permanent_claim = ROOT }
+					NOT = { is_core = ROOT	}
+				}
+				add_permanent_claim = ROOT
 			}
 		}
 	}
@@ -2554,6 +2656,70 @@ japanese_missions_eoc_3 = {
 		effect = { 
 			country_event = { id = flavor_mng.35 }
 			custom_tooltip = mng_insight_35_tt
+		}
+	}
+
+	t_china_the_silk_of_china2 = {
+		icon = mission_son_own_develop_clothes_and_salt
+		required_missions = { mng_tame_china_sorrow2 } 
+		position = 1
+		provinces_to_highlight = { 
+			OR = {
+				province_id = 2144
+				province_id = 4213
+				province_id = 692
+				province_id = 1838
+			}
+			OR = {
+				NOT = { num_of_times_improved = 10 }
+				NOT = { has_manufactory_trigger = yes }
+			}	
+		}
+		
+		trigger = {
+			2144 = { 
+				num_of_times_improved = 10
+				owned_by = ROOT
+				has_manufactory_trigger = yes
+			}
+			4213 = { 
+				num_of_times_improved = 10
+				owned_by = ROOT
+				has_manufactory_trigger = yes
+			}
+			692 = { 
+				num_of_times_improved = 10
+				owned_by = ROOT
+				has_manufactory_trigger = yes
+			}
+			1838 = {
+				num_of_times_improved = 10
+				owned_by = ROOT
+				has_manufactory_trigger = yes
+			}
+			2157 = {
+				num_of_times_improved = 10
+				owned_by = ROOT
+				has_manufactory_trigger = yes
+			}
+		}
+		
+		effect = {
+			2144 = {
+				change_trade_goods = silk
+			}
+			4213 = {
+				change_trade_goods = silk
+			}
+			692 = {
+				change_trade_goods = silk
+			}
+			1838 = {
+				change_trade_goods = dyes
+			}
+			2157 = {
+				change_trade_goods = dyes
+			}
 		}
 	}
 	
@@ -3538,6 +3704,26 @@ japanese_missions_eoc_4 = {
 			}
 		}
 	}
+
+	mng_heavens_will2 = {
+		icon = mng_heavens_will
+		required_missions = { mng_expand_yongle_dadian2 }
+		position = 1
+		
+		trigger = {
+			empire_of_china_num_reforms_passed = 10
+			is_emperor_of_china = yes
+			stability = 3
+			total_development = 2200
+			has_regency = no
+		}
+		
+		effect = {
+			country_event = { id = flavor_mng.38 } 
+			set_country_flag = mng_mandate_unleashed_flag
+			custom_tooltip = mng_insight_38_tt
+		}
+	}
 }
 
 DOM_japanse_missions_5 = {
@@ -4467,6 +4653,104 @@ japanese_missions_eoc_5 = {
 						add_prestige_or_monarch_power = { amount = 35 }
 					}
 				}
+			}
+		}
+	}
+
+	t_china_build_shipyards2 = {
+		icon = mission_portuguese_malacca 
+		required_missions = { mng_fortify_coast2 } 
+		position = 1
+		provinces_to_highlight = {
+			owned_by = ROOT
+			has_port = yes
+			OR = {
+				has_shipyard_building_trigger = no 
+				NOT = { development = 16 }
+			}
+		}
+		
+		trigger = {
+			num_of_owned_provinces_with = {
+				has_shipyard_building_trigger = yes
+				development = 16
+				value = 15
+			}
+			OR = {
+				num_of_heavy_ship = 30
+				num_of_galley = 70
+			}
+			OR = {
+				full_idea_group = maritime_ideas
+				dip = 6
+				monthly_dip = 10
+				national_focus = DIP
+			}
+		}
+		
+		effect = {
+			custom_tooltip = t_china_build_shipyards_tt
+			tooltip = {
+				add_province_modifier = {
+					name = t_chi_imperial_shipyards
+					duration = -1 
+				}
+			}
+			hidden_effect = {
+				every_owned_province = {
+					limit = {
+						has_port = yes
+						superregion = china_superregion
+					}
+					add_province_modifier = {
+						name = t_chi_imperial_shipyards
+						duration = -1
+					}
+				}
+			}
+		}
+	}
+
+	jap_chinese_industrial_revolution = {
+		icon = mission_state_manufactories
+		required_missions = { mng_shengshi_zhishi2 mng_heavens_will2 t_china_build_shipyards2 }
+		position = 11
+		trigger = {
+			if = {
+				limit = { 
+					has_dlc = "Rule Britannia" 
+				}
+				num_of_owned_provinces_with = {
+					has_building = furnace 
+					value = 4 
+				}
+				trading_bonus = {
+					trade_goods = coal 
+					value = yes 
+				}
+			}
+			else = {
+				num_of_owned_provinces_with = {
+					has_production_building_trigger = yes 
+					value = 30
+				}
+			}
+			num_of_trading_bonuses = 10
+			num_of_owned_provinces_with = {
+				has_manufactory_trigger = yes 
+				value = 50 
+			}
+			has_institution = manufactories 
+		}
+		effect = {
+			add_country_modifier = {
+				name = qng_industrial_revolution_modifier
+				duration = -1 
+			}
+			if = {
+				limit = { has_dlc = "Mandate of Heaven" } 
+				custom_tooltip = enable_industrialisation_tt
+				set_country_flag = enable_industrialisation_flag
 			}
 		}
 	}

@@ -12,6 +12,8 @@
  t_expand_theodosian_walls_decision_desc:0 "Expand the Theodosian Walls even further, to strengthen the city's defenses against modern siege tactics and artillery."
  
  # Modifiers
+ 
+ BYZ_warehouse_of_the_east_mod:0 "Warehouse of the East"
 
  BYZ_theodosian_wall_4:0 "Theodosian Walls"
  BYZ_theodosian_wall_4_desc:0 "Theodosian Walls are one of the symbols of Constantinople. Unbroken, this strip of fortifications protects the city from all invasions."

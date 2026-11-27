@@ -2651,14 +2651,19 @@ MEE_BYZ_economy_4 = {
 			monthly_income = 400 
 		}
 		effect = {
-			add_country_modifier_for_age = {
-				name = BYZ_economic_intimidation
-				age = age_of_reformation
-				else = "
-					add_dip_power = 100
-					add_years_of_income = 1
-				"
+			add_country_modifier = {
+				name = BYZ_warehouse_of_the_east_mod
+				duration = -1
 			}
+
+			# add_country_modifier_for_age = {
+			#	name = BYZ_economic_intimidation
+			#	age = age_of_reformation
+			#	else = "
+			#		add_dip_power = 100
+			#		add_years_of_income = 1
+			#	"
+			# }
 			
 			# custom_tooltip = " "
 			
@@ -4125,8 +4130,8 @@ MEE_BYZ_military_centralized_5 = {
 		trigger = {
 			not_in_mission_preview_mode = { key = BYZ }
 			
-			army_size = 200 
-			num_of_states = 25 
+			army_size = 100
+			num_of_states = 25
 			manpower = 100
 			if = {
 				limit = { 

@@ -2,6 +2,8 @@
 
  T_GREAT_YAMATO:0 "Yamato"
  T_GREAT_YAMATO_ADJ:0 "Yamato"
+ T_EMPIRE_OF_THE_RISING_SUN:0 "Empire of the Rising Sun"
+ T_EMPIRE_OF_THE_RISING_SUN_ADJ:0 "Imperial"
  t_defensive_war_against_europeans_in_eoc:0 "In Defense of the Celestial Empire"
 
  # Ideas
@@ -233,3 +235,15 @@
  t_jap_colonize_taiwan_desc:0 "The island of Taiwan lies unclaimed and ripe for expansion. By planting our banner there, we extend our reach across the sea and gain access to foreign markets."
  jap_conquer_philippines_title:0 "Conquer Philippines"
  jap_conquer_philippines_desc:0 "The islands to the south teem with fragmented tribes and trading ports. By extending our power over the archipelago, we dominate vital sea lanes and new resources."
+ mng_heavens_will2_title:0 "Heaven's Will"
+ mng_heavens_will2_desc:0 "The torch of the Heavens has passed onto our dynasty. To prove worthy and harness the power of China, we must display the excellence and competence needed to reform and tame the country, a feat none had accomplished for long before our dynasty came to power. This is truly a test of favor towards the holder of the Mandate of Heaven."
+ t_china_the_silk_of_china2_title:0 "The Silk of China"
+ t_china_the_silk_of_china2_desc:0 "The silk industry has been a cornerstone of our economy and culture for centuries. By supporting the silk industry, we can boost our economic growth, create jobs, and preserve an important aspect of our heritage."
+ qng_enlightened_assembly2_title:0 "Enlightened Assembly"
+ qng_enlightened_assembly2_desc:0 ""
+ t_china_build_shipyards2_title:0 "Support the Naval Industry"
+ t_china_build_shipyards2_desc:0 "The naval industry is crucial for our nation's defense and economic growth. By investing in the construction of shipyards, we can enhance our naval capabilities, create jobs, and stimulate economic development."
+ jap_chinese_industrial_revolution_title:0 "The Industrial Revolution"
+ jap_chinese_industrial_revolution_desc:0 "The roar of the engines, the happy whistling of steam and the advancement of the knowledge forefronts are moving forward as we harness the leaps and bounds that our economy is growing with. Manufacturing lines, industrialization and the advent of new machinery will pave the way for our glorious industrial awakening."
+ jap_conquer_manchuria_title:0 "The Jurchen Tribes"
+ jap_conquer_manchuria_desc:0 ""

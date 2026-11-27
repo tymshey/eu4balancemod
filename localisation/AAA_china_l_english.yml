@@ -24,6 +24,11 @@
  t_quanzhou_port:0 "Port of Quanzhou"
  t_potala_palace:0 "Potala Palace"
 
+ # Privileges
+
+ estate_nobles_relocate_the_qinwang_to_the_capital:0 "Relocate the Qinwang to the Capital"
+ estate_nobles_relocate_the_qinwang_to_the_capital_desc:0 "By relocating the Qinwang closer to the Imperial capital, we can ensure their loyalty to the state, at the price of decreased manpower levying from their estates, as well as some expected palatial intrigues native to their kind."
+
  # Decisions
 
  t_trigger_warlord_era_decision_title:0 "Trigger Warlord Era"

@@ -9610,7 +9610,7 @@ jap_era_tranquil_sun_modifier = {
 }
 
 jap_masters_dragon_throne_modifier = {
-	manpower_in_accepted_culture_provinces = 0.2
+	manpower_in_accepted_culture_provinces = 0.1
 }
 
 jap_divine_aspirations_modifier = {
@@ -10911,6 +10911,7 @@ BYZ_supporting_the_guilds = {
 }
 
 BYZ_queen_of_cities = {
+	local_development_cost = -0.2
 	local_governing_cost_increase = -50
 	local_governing_cost = -0.3
 }

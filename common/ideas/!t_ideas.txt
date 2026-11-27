@@ -173,7 +173,7 @@ t_BYZ_ideas = {
 	}
 	
 	bonus = {
-		development_cost = -0.05
+		development_cost = -0.1
 	}
 	
 	trigger = {

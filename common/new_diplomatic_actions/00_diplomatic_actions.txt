@@ -6298,8 +6298,16 @@ change_subject_color = {
 			FROM = { change_country_color = { color = { 40 110 140 } } }
 		}
 		else_if = {
+			limit = { tag = ARB }
+			FROM = { change_country_color = { color = { 90 168 68 } } }
+		}
+		else_if = {
 			limit = { tag = YUA }
 			FROM = { change_country_color = { color = { 212 76 76 } } }
+		}
+		else_if = {
+			limit = { tag = QNG }
+			FROM = { change_country_color = { color = { 230 170 76 } } }
 		}
 	}
 	ai_will_do = {

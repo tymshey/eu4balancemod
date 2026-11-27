@@ -1,5 +1,9 @@
 ### Country
 
+BYZ_warehouse_of_the_east_mod = {
+	development_cost_in_primary_culture = -0.1
+}
+
 ### Province
 
 BYZ_theodosian_wall_4 = {
