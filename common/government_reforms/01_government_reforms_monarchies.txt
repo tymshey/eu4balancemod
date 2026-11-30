@@ -916,9 +916,9 @@ british_monarchy = {
 	modifiers = {
 		max_absolutism = -15
 		parliament_backing_chance = 0.10
-		parliament_effect_duration = 5
-		annexation_relations_impact = -0.25
-		diplomats = 1
+		state_governing_cost = -0.1
+		development_cost_in_primary_culture = -0.05
+		nobles_influence_modifier = -0.1
 	}
 
 	conditional = {
