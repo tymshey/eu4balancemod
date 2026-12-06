@@ -5349,7 +5349,7 @@ gbr_ave_row_5 = {
 			#	quality_ideas = 7
 			#	offensive_ideas = 7
 			#}
-		}	
+		}
 		effect = {
 			custom_tooltip = gbr_refine_the_marines_tt
 			country_event = { id = flavor_england.3 }

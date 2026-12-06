@@ -863,7 +863,7 @@ the_foreign_aid_act = {
 		full_idea_group = influence_ideas
 	}	
 	
-	diplomatic_upkeep = 1
+	vassal_forcelimit_bonus = 0.5
 	diplomatic_reputation = 1
 	
 	effect = {}

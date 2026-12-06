@@ -116,7 +116,6 @@ just_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -183,7 +182,6 @@ righteous_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 
@@ -253,7 +251,6 @@ tolerant_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -302,7 +299,6 @@ kind_hearted_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -394,7 +390,6 @@ free_thinker_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -465,7 +460,6 @@ well_connected_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -519,7 +513,6 @@ calm_personality = {
 	easy_war_chance_multiplier = 0.75
 	
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -588,7 +581,6 @@ careful_personality = {
 	
 	wants_land = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -649,7 +641,6 @@ secretive_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -721,7 +712,6 @@ intricate_web_weaver_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -792,7 +782,6 @@ fertile_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -844,7 +833,6 @@ well_advised_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -916,7 +904,6 @@ benevolent_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -999,7 +986,6 @@ zealot_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -1046,7 +1032,6 @@ pious_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -1114,7 +1099,6 @@ lawgiver_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -1194,7 +1178,6 @@ midas_touched_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -1264,7 +1247,6 @@ incorruptible_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -1336,7 +1318,6 @@ architectural_visionary_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -1411,7 +1392,6 @@ scholar_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -1483,7 +1463,6 @@ entrepreneur_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -1543,7 +1522,6 @@ industrious_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -1612,7 +1590,7 @@ expansionist_personality = {
 		modifier = {
 			factor = 1
 			has_idea_group = exploration_ideas
-			has_idea_group = expansion_ideas
+			# has_idea_group = expansion_ideas
 		}
 		modifier = {
 			factor = 0.5
@@ -1636,7 +1614,6 @@ expansionist_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -1720,7 +1697,6 @@ charismatic_negotiator_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -1797,7 +1773,6 @@ silver_tongue_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -1882,7 +1857,6 @@ conqueror_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -1958,7 +1932,6 @@ tactical_genius_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -2027,7 +2000,6 @@ bold_fighter_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -2086,7 +2058,6 @@ strict_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -2159,7 +2130,6 @@ inspiring_leader_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -2226,7 +2196,6 @@ martial_educator_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -2296,7 +2265,6 @@ navigator_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -2360,7 +2328,6 @@ fierce_negotiator_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -2471,7 +2438,6 @@ babbling_buffoon_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -2573,7 +2539,6 @@ embezzler_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -2687,7 +2652,6 @@ infertile_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -2792,7 +2756,6 @@ drunkard_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -2893,7 +2856,6 @@ sinner_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -3024,7 +2986,6 @@ greedy_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -3124,7 +3085,6 @@ cruel_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -3240,7 +3200,6 @@ naive_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -3351,7 +3310,6 @@ craven_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -3451,7 +3409,6 @@ loose_lips_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -3549,7 +3506,6 @@ obsessive_perfectionist_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -3653,7 +3609,6 @@ malevolent_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -3695,7 +3650,6 @@ legendary_pirate_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -3797,7 +3751,6 @@ humane_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -3910,7 +3863,6 @@ petty_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -3967,7 +3919,6 @@ reformist_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -3987,7 +3938,6 @@ legendary_conqueror_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -4004,7 +3954,6 @@ great_engineer_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -4093,7 +4042,6 @@ patron_of_arts_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -4109,7 +4057,6 @@ papal_puppetmaster_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 
@@ -4133,7 +4080,6 @@ iron_crowned_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -4151,7 +4097,6 @@ peasant_revolt_leader_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -4176,7 +4121,6 @@ merchant_basileus_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -4194,7 +4138,6 @@ orangist_stadholder_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -4261,7 +4204,6 @@ reaver_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	
@@ -4277,7 +4219,6 @@ last_knight_personality = {
 	wants_land = yes
 	underestimate_ae = yes
 	knowledge_sharing = yes
-	wants_condottieri = yes
 	lower_autonomy = yes
 	wants_avoid_ugly_borders = yes
 	

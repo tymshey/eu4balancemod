@@ -3,7 +3,7 @@
 #
 # Effects are fully scriptable here.
 
-tymshey_ai_harsh_treatment = {
+tymshey_ai_harsh_treatment = { # this is essentially a general ai modifier
 	potential = {
 		ai = yes
 	}
@@ -15,6 +15,7 @@ tymshey_ai_harsh_treatment = {
 	global_unrest = -2
 	harsh_treatment_cost = 20
 	development_cost_in_primary_culture = -0.1
+	diplomatic_upkeep = -1
 }
 
 tymshey_ai_colonization = {

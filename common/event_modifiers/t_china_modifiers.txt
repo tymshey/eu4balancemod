@@ -22,7 +22,7 @@ chi_inefficient_taxation = {
 }
 
 qng_self_strengthening_movement_quality = {
-    fire_damage = 0.1
+    discipline = 0.05
     fire_damage_received = -0.1
     global_manpower_modifier = -0.2
     land_forcelimit_modifier = -0.2
@@ -57,5 +57,6 @@ t_chi_centre_of_islamic_culture = { # not exclusively used by china
 t_chi_shanghai = {
     picture = "t_major_harbour"
     trade_goods_size_modifier = 0.1
-    local_development_cost = -0.3
+    local_development_cost = -0.5
+    ship_recruit_speed = -0.5
 }

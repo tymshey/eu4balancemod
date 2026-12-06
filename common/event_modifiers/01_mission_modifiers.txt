@@ -10893,7 +10893,7 @@ BYZ_secondary_trade_capital = {
 }
 
 BYZ_primary_trade_capital = {
-	local_development_cost = -0.2
+	local_development_cost = -0.25
 	province_trade_power_value = 15
 }
 
@@ -10911,7 +10911,7 @@ BYZ_supporting_the_guilds = {
 }
 
 BYZ_queen_of_cities = {
-	local_development_cost = -0.2
+	local_development_cost = -0.3
 	local_governing_cost_increase = -50
 	local_governing_cost = -0.3
 }

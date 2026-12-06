@@ -369,7 +369,8 @@ enforce_religious_law = {
 		full_idea_group = spy_ideas
 	}
 
-	development_cost = -0.05
+	warscore_cost_vs_other_religion = -0.1
+	establish_order_cost = -0.2
 	
 	effect = {}
 	removed_effect = {}
@@ -623,8 +624,8 @@ the_education_act = {
 		full_idea_group = plutocracy_ideas
 	}
 
-  reelection_cost = -0.3
-  	republican_tradition = 0.5
+  	idea_cost = -0.05
+	burghers_privilege_slots = 1
 
 	effect = {}
 	removed_effect = {}
@@ -646,8 +647,8 @@ policy_of_calculate_delay = {
 		full_idea_group = diplomatic_ideas
 	}
 	
-	manpower_in_true_faith_provinces= 0.10
- 
+	development_cost = -0.05
+	great_project_upgrade_cost = -0.15
 
 	effect = {}
 	removed_effect = {}
@@ -1124,7 +1125,7 @@ cultural_recognition_act = {
 	}	
 	
 	num_accepted_cultures = 1
-	prestige_decay = -0.01
+	development_cost_in_primary_culture = -0.05
 	republican_tradition = 0.3
 	
 	effect = {}
@@ -2457,7 +2458,7 @@ war_industry_act = {
 		full_idea_group = offensive_ideas
 	}
 
-	artillery_cost = -0.25
+	reinforce_speed = 0.2
 	
 	ai_will_do = {
 		factor = 1
